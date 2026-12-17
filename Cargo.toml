@@ -1,0 +1,11 @@
+[package]
+name = "nwx"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+colors-rs = "1.0.0"
+viuer = { version = "0.11", features = ["print-file"], optional = true }
+
+[features]
+images = ["dep:viuer"]
